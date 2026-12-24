@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Aspiring Java Backend & Full Stack Developer<br><br>🚀 Passionate about building scalable and efficient software solutions<br><br>📚 Continuously learning new technologies and development best practices<br><br>📫 Open to Software Development opportunities
+💻 Aspiring Full Stack Developer<br><br>🚀 Passionate about building scalable and efficient software solutions<br><br>📚 Continuously learning new technologies and development best practices<br><br>📫 Open to Software Development opportunities
 
 
 ## 🌐 Socials:
